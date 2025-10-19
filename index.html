@@ -1,0 +1,87 @@
+!<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <!-- HEADER -->
+  <header>
+    <div class="logo">Okechukwu Okonkwo</div>
+    <nav id="nav-links">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="menu-toggle" id="menu-toggle">☰</div>
+  </header>
+
+  <!-- ABOUT -->
+  <section id="about" class="about">
+    <h2>My Portfolio</h2>
+    <div class="about-content">
+      <img src="media/AnimeX_-1714754284.jpeg" alt="floating image" class="floating-image"/>
+      <p>
+        Hi! I’m Okechukwu Okonkwo, a passionate web developer who loves building responsive and creative websites using HTML, CSS, and JavaScript. Welcome to my portfolio where I showcase some of my recent projects and skills. Feel free to explore and contact me for any collaboration opportunities!
+      </p>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="projects">
+    <h2>My Projects</h2>
+    <div class="project-container">
+      <div class="project-card">
+        <img src="media/as how pics.jpg" alt="Project 1" />
+        <h3>Project One</h3>
+        <p>A landing page built with HTML and CSS.</p>
+      </div>
+
+      <div class="project-card">
+        <img src="media/laugh.jpg" alt="Project 2" />
+        <h3>Project Two</h3>
+        <p>A responsive portfolio using Flexbox and media queries.</p>
+      </div>
+
+      <div class="project-card">
+        <img src="media/sapa pics.jpg" alt="Project 3" />
+        <h3>Project Three</h3>
+        <p>A creative product page design built for mobile-first experience.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <p>Email: <a href="gabrielokey77@gmail.com">gabrielokey77@gmail.com</a></p>
+    <form>
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 Okechukwu Okonkwo</p>
+    <div class="socials">
+      <a href="https://www.facebook.com" target="_blank" >Facebook</a>
+      <a href="https://www.twitter.com" target="_blank">Twitter</a>
+      <a href="https://www.instagram.com" target="_blank">instagram</a>
+    </div>
+  </footer>
+
+  <script>
+    // Simple mobile menu toggle
+    const toggle = document.getElementById('menu-toggle');
+    const nav = document.getElementById('nav-links');
+    toggle.addEventListener('click', () => {
+      nav.classList.toggle('show');
+    });
+  </script>
+</body>
+</html>
